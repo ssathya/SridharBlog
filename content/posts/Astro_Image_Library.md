@@ -6,7 +6,7 @@ title = 'Astro Image Library'
 
 I've written several blog posts featuring images of various Deep Sky Objects (DSOs), but sharing them during a group chat can be difficult. In this blog, I'll collect all the images I've captured so far, along with any I take in the future. As you might imagine, it will be a long blog with many images.
 
-## Dumbbell Nebula
+## Dumbbell Nebula (M 27, NGC 6853)
 This is the first celestial object that we shot that we can't see with our naked eye. It's the Dumbbell Nebula. 
 
 <a target="imageTab" href="../images/M_27_Final.jpg">
@@ -15,7 +15,7 @@ This is the first celestial object that we shot that we can't see with our naked
 
 Located in the constellation Vulpecula, the Dumbbell Nebula is a planetary nebula about 1360 light-years away. Charles Messier discovered it in 1764, making it the first planetary nebula ever discovered.
 
-## Butterfly Nebula
+## Butterfly Nebula (NGC 6302)
 
 Here is an image of the Butterfly Nebula that we shot. When one shoots this nebula, it looks like this.
 
@@ -29,14 +29,14 @@ However, images of the Butterfly Nebula often look like the one below, which is 
   <img src="../images/ButterflyEnhanced.jpg" alt="Butterfly Enhanced" width="75">
 </a>
 
-## Great Hercules Cluster
+## Great Hercules Cluster(M 13)
 Messier 13, commonly known as the Great Hercules Cluster, is a prominent globular cluster located in the constellation Hercules. It is one of the brightest and best-known star clusters in the night sky.
 
 <a target="imageTab" href="../images/M_13.jpg">
 <img src="../images/M_13.jpg" alt="Great Hercules Cluster" width="500">
 </a>
 
-## North America Nebula
+## North America Nebula (NGC 7000)
 Now we'll look at a massive nebula called the North America Nebula (NGC 7000, Caldwell 20), an emission nebula in the constellation Cygnus named for its North America-like shape. It lies about 2,590 light-years away and is often hard to see with the naked eye, but binoculars and telescopes can show it as a faint, cloudy patch near Deneb.
 
 <a target="imageTab" href="../images/NGC_7000_Enhanced.jpg">
@@ -49,7 +49,7 @@ Now we'll look at a massive nebula called the North America Nebula (NGC 7000, Ca
 
 Shot during the Solar Eclipse in 2026.
 
-## Pyramid Cluster
+## Pyramid Cluster (M39)
 
 The following image is a picture of the  Pyramid Cluster which is also catalogued as Messier 39 (M39) or  NGC 7092. The bright blue stars are more massive when compared to the other stars. Because massive stars use up their fuel faster, they evolve more quickly; the blue stars still shining in M39 are simply the massive ones that haven’t yet left the main sequence. The white stars are generally cooler and less massive, so they can remain in that stage longer. 
 
@@ -57,7 +57,7 @@ The following image is a picture of the  Pyramid Cluster which is also catalogue
 <img src="../images/M39PyramidCluster.jpg" alt="M 39 Pyramid Cluster" width="500">
 </a>
 
-## Veil Nebula
+## Veil Nebula (NGC 6960)
 The Veil Nebula isn’t a single nebula — it’s a large supernova remnant whose visible filaments have been broken up into multiple cataloged nebulae.
 
  Astronomers typically divide the Veil Nebula into three major components, plus several smaller knots:
@@ -86,21 +86,21 @@ The Western Veil Nebula is beautiful on its own, and I think it deserves an imag
 <img src="../images/NGC_6960-2.jpg" alt="Veil Nebula" width="500">
 </a>
 
-## Andromeda Galaxy
+## Andromeda Galaxy (M 31)
 Andromeda is the closest spiral galaxy to our own Milky Way. You can see it with the unaided eye on clear, dark nights. Andromeda is about twice the size of the Milky Way and contains roughly one trillion stars.
 
 <a target="imageTab" href="../images/Andromeda-1.jpg">
 <img src="../images/Andromeda-1.jpg" alt="Andromeda Galaxy" width="500">
 </a>
 
-## Triangulum Galaxy
+## Triangulum Galaxy (M 33)
 This is one of my favorites. Though it is much smaller than Andromeda, I like its spiral structure and the sparkling stars in its core.
 
 <a target="imageTab" href="../images/Veena-Triangulum.jpg">
 <img src="../images/Veena-Triangulum.jpg" alt="Triangulum Galaxy" width="500">
 </a>
 
-## Pacman Nebula
+## Pacman Nebula (NGC 281)
 
 NGC 281 is a bright emission nebula and is also known as the Pacman Nebula. Edward Barnard discovered the nebula in 1883. It gets its iconic moniker from a distinct dark lane of dust that cuts across the glowing red hydrogen gas, forming a shape that resembles the classic video game character. This celestial structure is an active star-forming region where new stellar bodies are born. At its core, the nebula houses the young open cluster IC 1590, which provides the energetic radiation that illuminates and shapes the surrounding gas.
 
@@ -167,7 +167,7 @@ Some interesting facts:
 
 You can find additional details [here](https://en.wikipedia.org/wiki/List_of_Andromeda's_satellite_galaxies).
 
-## Elephant Trunk - IC 1396
+## Elephant Trunk (IC 1396)
 
 IC 1396 is a vast emission nebula in the constellation Cepheus, located roughly 2,400 light-years from Earth. Spanning about 3 degrees across the sky, it is energized by the massive multiple star HD 206267 near its center. Embedded within the complex is IC 1396A—commonly known as the Elephant's Trunk Nebula—a dense, curving globule of gas and dust whose bright rim is shaped by radiation and stellar winds. Compression along these dark globules has triggered active star formation, spawning young protostars inside the cloud. Near the edge of the region also lies Mu Cephei, the famous red supergiant known as Herschel's Garnet Star.
 
