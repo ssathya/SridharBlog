@@ -1,3 +1,4 @@
+
 +++
 date = '2026-10-11T15:28:12-04:00'
 draft = false
@@ -134,7 +135,7 @@ The Heart Nebula (IC 1805) is a large emission nebula. This iconic astrophotogra
 <img src="../images/IC_1805_1.jpg" alt="Heart Nebula" width="500">
 </a>
 
-## Messier 110
+## Messier 110 (M 110)
 
 This is an interesting Deep-Sky Object (DSO). 
 
@@ -173,4 +174,21 @@ IC 1396 is a vast emission nebula in the constellation Cepheus, located roughly 
 
 <a target="imageTab" href="../images/IC 1396_final_1.jpg">
 <img src="../images/IC 1396_final_1.jpg" alt="Elephant Trunk" width="500">
+</a>
+
+## Pleiades cluster (M 45)
+
+The Pleiades, also known as the Seven Sisters and Messier 45 (M45), is an open star cluster containing young stars. Most observers count six stars unaided, but darker skies and longer exposures reveal fainter companions. Blue reflection nebulosity surrounds the brightest members: Alcyone, Atlas, Electra, Maia, Merope, Taygeta, Pleione, Celaeno, and Asterope. 
+
+The cluster is dominated by [hot blue luminous stars](https://en.wikipedia.org/wiki/OB_star "OB star") that have formed within the last 100 million years. The M45 group played an important role in ancient times in establishing many calendars, thanks to the combination of two remarkable elements.
+
+This is the image I shot:
+<a target="imageTab" href="../images/M_45_Publish.jpg">
+<img src="../images/M_45_Publish.jpg" alt="The Pleiades" width="500">
+</a>
+
+Gemini helped identify _the seven sisters,_ and it updated the image as follows:
+
+<a target="imageTab" href="../images/Gemini_Generated_Image_qqxht1qqxht1qqxh.jpeg">
+<img src="../images/Gemini_Generated_Image_qqxht1qqxht1qqxh.jpeg" alt="The Pleiades" width="500">
 </a>
