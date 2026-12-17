@@ -192,3 +192,13 @@ Gemini helped identify _the seven sisters,_ and it updated the image as follows:
 <a target="imageTab" href="../images/Gemini_Generated_Image_qqxht1qqxht1qqxh.jpeg">
 <img src="../images/Gemini_Generated_Image_qqxht1qqxht1qqxh.jpeg" alt="The Pleiades" width="500">
 </a>
+
+## Flaming Star Nebula (IC 405)
+
+C 405, the Flaming Star Nebula, lies about 1,500 light-years away in Auriga, the Charioteer. Its apparent span is roughly 37 by 19 arcminutes—about 16 by 8 light-years at that distance, though published angular-size figures vary with the boundaries used. The nebula is a mix of glowing gas and dust reflecting starlight, shaped and illuminated by the hot, runaway star AE Aurigae. From mid-northern latitudes, Auriga is best placed for evening viewing in winter, especially around late fall through early spring. IC 405 itself is a challenging visual target: under dark, dry skies it may be glimpsed with a small telescope, but its faint, broad glow is much easier to capture in long-exposure photographs.
+
+John Martin Schaeberle first discovered the nebula in 1892; astrophotographers Max Wolf and Eugen von Gothard independently recorded it soon afterward. The “Flaming Star” nickname is associated with Wolf, who described the star as surrounded by curved, flame-like forms. Auriga also offers rewarding small-telescope targets: the open clusters M36, M37, and M38 are bright and easy to locate, while NGC 1907 sits near M38 and forms a compact companion in the same low-power view. Nearby IC 410, the Tadpole Nebula, is a striking photographic neighbor, though its faintness makes it much harder to see visually than the clusters.
+
+<a target="imageTab" href="../images/IC_405.jpg">
+<img src="../images/IC_405.jpg" alt="Flaming Star Nebula" width="500">
+</a>
