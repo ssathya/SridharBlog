@@ -202,3 +202,17 @@ John Martin Schaeberle first discovered the nebula in 1892; astrophotographers M
 <a target="imageTab" href="../images/IC_405.jpg">
 <img src="../images/IC_405.jpg" alt="Flaming Star Nebula" width="500">
 </a>
+
+## Soul Nebula (IC 1848)
+
+The Soul Nebula, cataloged as **IC 1848**, is a large emission nebula and star-forming region in **Cassiopeia**, about 6,500–7,500 light-years from Earth. Though **IC 1848** technically refers to the young open star cluster embedded in the nebula, the designation is commonly used for the entire nebula. American astronomer **Edward Emerson Barnard** first discovered it photographically and reported it to **Cecil Dreyer**, who listed it as entry 1848 in his _Second Index Catalog_, published in **1910**. 
+
+<a target="imageTab" href="../images/IC 1848_final-1.jpg">
+<img src="../images/IC 1848_final-1.jpg" alt="Soul Nebula" width="500">
+</a>
+
+I made a few more enhancements to the image, but I can’t decide whether I love or hate it. I like how much better it looks, but I hate how artificial it feels. 
+
+<a target="imageTab" href="../images/Gemini_Generated_Image_3206f393e752e059.jpeg">
+<img src="../images/Gemini_Generated_Image_3206f393e752e059.jpeg" alt="Soul Nebula" width="500">
+</a>
