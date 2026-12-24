@@ -216,3 +216,17 @@ I made a few more enhancements to the image, but I can’t decide whether I love
 <a target="imageTab" href="../images/Gemini_Generated_Image_3206f393e752e059.jpeg">
 <img src="../images/Gemini_Generated_Image_3206f393e752e059.jpeg" alt="Soul Nebula" width="500">
 </a>
+
+## Double Cluster (C 14)
+
+At the Perseus–Cassiopeia border, Caldwell 14—the Double Cluster—comprises two adjacent open clusters: NGC 869 (h Persei) and NGC 884 (χ Persei). Visible to the unaided eye as a misty patch, it has been known since antiquity. Hipparchus recorded it around 130 BC; in his 1603 star atlas *Uranometria*, Johann Bayer assigned the designation Chi (χ) Persei, with its companion later labeled h Persei. William Herschel first documented the pair as two distinct clusters in the late 18th century. In 1995, Sir Patrick Moore added it to his Caldwell Catalog as Caldwell 14, including an object Charles Messier had famously omitted.
+
+<a target="imageTab" href="../images/C 14_final.jpg">
+<img src="../images/C 14_final.jpg" alt="Double Cluster" width="500">
+</a>
+
+About 7,500 light-years away in the Milky Way’s Perseus Arm, the clusters fit together in a wide-field frame. NGC 869 is denser, with roughly 200–250 bright members and thousands of fainter stars; NGC 884 has about 150–200 prominent members. Together they contain more than 300–400 hot, blue-white stars, alongside older, cooler red supergiants—especially in NGC 884—that add amber and gold tones. Captured with the Seestar S30, this 12–14-million-year-old system shows crisp detail against a rich Milky Way starfield after image stretching and finishing adjustments.
+
+<a target="imageTab" href="../images/C_14_labelled.jpg">
+<img src="../images/C_14_labelled.jpg" alt="Double Cluster" width="500">
+</a>
